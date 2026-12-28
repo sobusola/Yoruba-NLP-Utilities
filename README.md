@@ -191,7 +191,7 @@ to formatin and can be used instead. Similarly, outformat is similar to formatou
 ### Example 2: Yorùbá Word Syllabification
 
 ```python
-from yoruba_utilities.yorusyllabifier import syllabify
+from yoruba_utilities.yorusyllabifier import syllabifier
 
 word = "àkàrà"
 

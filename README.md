@@ -153,7 +153,7 @@ Clone the repository:
 
 Navigate to the project directory:
 
-    cd src/yoruba_utilities
+    cd yoruba_utilities
 
 Install the package:
 
@@ -173,7 +173,7 @@ function names implemented in your modules.
 ### Example 1: Preprocessing Yorùbá Text
 
 ```python
-from yoruba_utilities.formattex import formatin, formatout
+from yoruba_utilities.formattex import formatin, informat, formatout, outformat
 
 text = "Àwọn ọmọ"
 
@@ -185,7 +185,8 @@ postprocessed_text = formatout(preprocessed_text)
 ```
 
 The preprocessing function prepares the input for
-subsequent Yorùbá text processing operations.
+subsequent Yorùbá text processing operations. Note that informat is similar
+to formatin and can be used instead. Similarly, outformat is similar to formatout.
 
 ### Example 2: Yorùbá Word Syllabification
 
@@ -208,7 +209,7 @@ returned with the `#` prefix.
 ### Example 3: Preliminary Yorùbá Word Validation
 
 ```python
-from yoruba_toolkit.checkifyorubaword import check_word
+from yoruba_utilities.checkifyorubaword import check_word
 
 word = "àkàrà"
 
@@ -306,10 +307,8 @@ please cite it as follows:
 [Asahiah Franklin Oladiipo. (2026). Yorùbá Word Processing Toolkit: A Python Package for Yorùbá Text Preprocessing, Syllabification and Preliminary Word Validation.]
 or 
 [Kumolalo, F. O., Adagunodo, E. R., & Odejobi, O. A. (2010). Development of a syllabicator for Yorùbá language. Proceedings of OAU TekConf, 47-51.]
-[Repository URL]
+[Repository URL](The syllabifier code is available at https://github.com/sobusola/Yoruba-Syllabifier)
 
 ## Acknowledgements
 The Syllabicator-for-Yoruba-Language was  first developed as a Java package. This package is a Python version  updated twice.
-[The first version of the syllabifier was first presented in the paper: Kumolalo, F. O., Adagunodo, E. R., & Odejobi, O. A. (2010). Development of a syllabicator for Yorùbá language. Proceedings of OAU TekConf, 47-51.]
-https://www.researchgate.net/profile/Franklin-Asahiah/publication/321184495_Development_of_a_Syllabicator_for_Yoruba_Language/links/5a14050b0f7e9b1e5730af94/Development-of-a-Syllabicator-for-Yoruba-Language.pdf
-The syllabifier code is available at https://github.com/sobusola/Yoruba-Syllabifier
+[The first version of the syllabifier was first presented in the paper: Kumolalo, F. O., Adagunodo, E. R., & Odejobi, O. A. (2010). Development of a syllabicator for Yorùbá language. Proceedings of OAU TekConf, 47-51.](https://www.researchgate.net/profile/Franklin-Asahiah/publication/321184495_Development_of_a_Syllabicator_for_Yoruba_Language/links/5a14050b0f7e9b1e5730af94/Development-of-a-Syllabicator-for-Yoruba-Language.pdf)
